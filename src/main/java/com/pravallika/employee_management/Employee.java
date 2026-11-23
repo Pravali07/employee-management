@@ -10,7 +10,11 @@ public class Employee {
     private Long id;
     private String name, email;
 
-    protected Employee(){}
+    public Employee(Long id, String name, String email){
+        this.id = id;
+        this.name = name;
+        this.email = email;
+    }
     public void setEmail(String email){
         this.email = email;
     }
