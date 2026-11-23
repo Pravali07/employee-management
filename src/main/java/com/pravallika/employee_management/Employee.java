@@ -1,14 +1,16 @@
 package com.pravallika.employee_management;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table(name="employees")
 public class Employee {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String name, email;
-    public Employee(Long id, String name, String email){
-        this.id = id;
-        this.name = name;
-        this.email = email;
-    }
 
+    protected Employee(){}
     public void setEmail(String email){
         this.email = email;
     }
