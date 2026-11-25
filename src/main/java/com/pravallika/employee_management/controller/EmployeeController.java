@@ -4,6 +4,7 @@ package com.pravallika.employee_management.controller;
 import com.pravallika.employee_management.dto.CreateEmployeeRequest;
 import com.pravallika.employee_management.dto.EmployeeResponse;
 import com.pravallika.employee_management.service.EmployeeService;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -26,7 +27,7 @@ public class EmployeeController {
     // Create employee
     @PostMapping("/employees")
     public EmployeeResponse create(
-            @RequestBody CreateEmployeeRequest request
+           @Valid @RequestBody CreateEmployeeRequest request
     ) {
         return employeeService.createEmployee(request);
     }

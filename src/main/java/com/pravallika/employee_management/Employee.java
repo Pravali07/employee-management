@@ -10,6 +10,10 @@ public class Employee {
     private Long id;
     private String name, email;
 
+    public Employee(){
+
+    }
+
     public Employee(Long id, String name, String email){
         this.id = id;
         this.name = name;
